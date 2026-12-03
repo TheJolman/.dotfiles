@@ -41,6 +41,7 @@
     ncdu # disk usage analyzer
     hwinfo
     dig
+    iw
     whois
 
     # ---- Dev Tools ---- #
