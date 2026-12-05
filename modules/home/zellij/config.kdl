@@ -1,10 +1,16 @@
 show_startup_tips false
+show_setup_screen false
 pane_frames false
+set_title true
 // theme "dracula"
-copy_on_select true
+
 copy_clipboard "system"
 copy_command "wl-copy"
-set_title true
+
+// session_name "default"
+// attach_to_session true
+
+default_layout "compact"
 
 keybinds clear-defaults=true {
     normal {
@@ -127,12 +133,33 @@ keybinds clear-defaults=true {
             SwitchToMode "Normal"
         }
         // Session
+        bind "m" {
+            LaunchOrFocusPlugin "session-manager" {
+                floating true
+            }
+            SwitchToMode "Normal"
+        }
         bind "d" {
             Detach
         }
         bind "q" {
             Quit
         }
+
+        bind "g" {
+            Run "lazygit" {
+                floating true
+                close_on_exit true
+            }
+            SwitchToMode "Normal"
+        }
+
+        // bind "e" {
+        //     LaunchOrFocusPlugin "zellij:strider" {
+        //         floating true
+        //         move_to_focused_tab true
+        //     }
+        // }
     }
 }
 
