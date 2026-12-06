@@ -102,10 +102,7 @@ hl.bind(
   mod .. ' + PRINT',
   hl.dsp.exec_cmd('hyprshot -m region -m output -o ~/Pictures/Screenshots')
 )
-hl.bind(
-  mod .. ' + SHIFT + PRINT',
-  hl.dsp.exec_cmd('hyprshot -m region -m output -o --clipboard-only')
-)
+hl.bind(mod .. ' + SHIFT + PRINT', hl.dsp.exec_cmd('hyprshot -m region -m output --clipboard-only'))
 
 -- Windows
 -- Move focus with mod + arrow keys
